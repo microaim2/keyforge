@@ -121,7 +121,7 @@ keyforge/
 - React
 - Vite
 - GitHub
-- Figma
+- Figma 
 
 ## Wireframes
 
@@ -131,6 +131,4 @@ De wireframes zijn gemaakt in Figma.
 - Shop (Desktop en Mobiel)
 - Keyboard Builder (Desktop en Mobiel)
 
-[Bekijk de wireframes in Figma]([git add docs/wireframes
-git commit -m "Add desktop and mobile wireframes"
-git push origin develop](https://www.figma.com/design/lGddJBvR8qrWCKSH2NPLqb/Untitled?node-id=0-1&t=IdcBg5nlvc9FNQhI-1))
+[Bekijk de wireframes in Figma](https://www.figma.com/design/lGddJBvR8qrWCKSH2NPLqb/Untitled?node-id=0-1&t=IdcBg5nlvc9FNQhI-1)
