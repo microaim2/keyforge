@@ -1,16 +1,126 @@
-# React + Vite
+# KeyForge
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## 1. Projectbeschrijving
 
-Currently, two official plugins are available:
+KeyForge is een webshop voor mechanische toetsenborden.
+Op deze website kunnen gebruikers verschillende toetsenborden
+bekijken en hun eigen toetsenbord samenstellen.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Het doel van dit project is om een moderne en gebruiksvriendelijke
+webshop te ontwikkelen voor gamers, programmeurs en liefhebbers
+van mechanische toetsenborden.
 
-## React Compiler
+Dit project wordt gemaakt voor het vak SD Essentials,
+hoofdstuk 9 - Projectopzet.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Het project bevindt zich momenteel in de voorbereidingsfase.
 
-## Expanding the Oxlint configuration
+## 2. Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+De volgende functionaliteiten zijn gepland:
+
+- Homepage met populaire producten
+- Productoverzicht met mechanische toetsenborden
+- Producten filteren op prijs en formaat
+- Eigen toetsenbord samenstellen
+- Switches, keycaps en behuizing kiezen
+- Automatische prijsberekening
+- Producten toevoegen aan de winkelwagen
+- Responsive design voor desktop en mobiel
+
+## 3. Tech Stack
+
+| Technologie | Gebruik |
+|-------------|---------|
+| React | Gebruikersinterface |
+| JavaScript | Functionaliteit |
+| HTML | Paginastructuur |
+| CSS | Vormgeving |
+| Vite | Ontwikkelomgeving |
+| Git | Versiebeheer |
+| GitHub | Online repository |
+| Figma | Wireframes en ontwerp |
+
+## 4. Installatie
+
+Voor dit project heb je Node.js, npm en Git nodig.
+
+### Stap 1 - Repository klonen
+
+```bash
+git clone https://github.com/microaim2/keyforge.git
+```
+
+### Stap 2 - Projectmap openen
+
+```bash
+cd keyforge
+```
+
+### Stap 3 - Dependencies installeren
+
+```bash
+npm install
+```
+
+### Stap 4 - Project starten
+
+```bash
+npm run dev
+```
+
+Open de lokale URL die in de terminal verschijnt.
+
+## 5. Projectstructuur
+
+```text
+keyforge/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── styles/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── docs/
+│   ├── wireframes/
+│   ├── user-stories.md
+│   ├── planning.md
+│   └── design-system.md
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+- `public/` - Statische bestanden.
+- `src/` - Broncode van de applicatie.
+- `assets/` - Afbeeldingen en andere bestanden.
+- `components/` - Herbruikbare React-componenten.
+- `pages/` - Verschillende pagina's van de webshop.
+- `styles/` - CSS-bestanden.
+- `docs/` - Projectdocumentatie.
+- `wireframes/` - Ontwerpen van de pagina's.
+
+## 6. Contact en credits
+
+- Naam: Tymur Storozhenko
+- Opleiding: Software Developer
+- Vak: SD Essentials
+- Periode: 2
+- GitHub: [microaim2](https://github.com/microaim2)
+
+### Gebruikte hulpmiddelen
+
+- PhpStorm
+- React
+- Vite
+- GitHub
+- Figma (gepland)
+- ChatGPT / Codex voor ondersteuning bij de projectopzet
+  en het schrijven van de documentatie.
